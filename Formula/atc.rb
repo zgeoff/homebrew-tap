@@ -1,28 +1,28 @@
 class Atc < Formula
   desc "Terminal control tower for coding-agent sessions"
   homepage "https://github.com/zgeoff/atc"
-  version "9.1.0"
+  version "9.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/zgeoff/atc/releases/download/@zgeoff/atc@9.1.0/atc-darwin-arm64"
-      sha256 "3efe6e6560f83d2f5f1cea686506a21d7180511d4df2e0cd1be1b1e124378ad4"
+      url "https://github.com/zgeoff/atc/releases/download/@zgeoff/atc@9.2.0/atc-darwin-arm64"
+      sha256 "6a89cec7e40484bf904b3268711b219fb0e6c727af5b859b3f113de0eca7d60e"
     end
     on_intel do
-      url "https://github.com/zgeoff/atc/releases/download/@zgeoff/atc@9.1.0/atc-darwin-x64"
-      sha256 "24b5b677ccc382261b00a10024f5070ae19d845ac8c530a60c4f76ebf5406ad7"
+      url "https://github.com/zgeoff/atc/releases/download/@zgeoff/atc@9.2.0/atc-darwin-x64"
+      sha256 "3aef4f7a0ada9b64d3eb3dc78037d5ed174934d1937d1d49c44cf8123fd77ac4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zgeoff/atc/releases/download/@zgeoff/atc@9.1.0/atc-linux-arm64"
-      sha256 "986d7c52aad19e8e0bb3114538434b4dc2e24801dfe361e11a7182576cf13f7a"
+      url "https://github.com/zgeoff/atc/releases/download/@zgeoff/atc@9.2.0/atc-linux-arm64"
+      sha256 "12ca3520e5ab227fafeaadf954f3c093df58c70c3bbc11250c861c74bbc8ccca"
     end
     on_intel do
-      url "https://github.com/zgeoff/atc/releases/download/@zgeoff/atc@9.1.0/atc-linux-x64"
-      sha256 "2f65ae63cbaa14dcb19bb43586ae842b54913c8eba784ad3aaab6ca7ecc3fb1d"
+      url "https://github.com/zgeoff/atc/releases/download/@zgeoff/atc@9.2.0/atc-linux-x64"
+      sha256 "9e22261f76c83fa70cb11eebb962f3cab2c4971b396df27611558f0ecf1bfab6"
     end
   end
 
