@@ -1,28 +1,28 @@
 class Impz < Formula
   desc "CLI for impd: persistent Linux microVMs that sleep when idle"
   homepage "https://github.com/zgeoff/impz"
-  version "8.22.0"
+  version "8.23.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/zgeoff/impz/releases/download/v8.22.0/impz-darwin-arm64"
-      sha256 "39bcc52075b05170f33a39eeb7ae5665632dbedc482f065d913f778796a13982"
+      url "https://github.com/zgeoff/impz/releases/download/v8.23.0/impz-darwin-arm64"
+      sha256 "bef4bb549f2db410b03187c44919a3c6a2c5138beb29e93e912532ea5b025f8b"
     end
     on_intel do
-      url "https://github.com/zgeoff/impz/releases/download/v8.22.0/impz-darwin-x64"
-      sha256 "ba313597e4c053d4993009c376959b08098af1b2aa20579f47b952b906c27f5c"
+      url "https://github.com/zgeoff/impz/releases/download/v8.23.0/impz-darwin-x64"
+      sha256 "a0425e5314e1b8c7d25f43dbad58ab5209692aeef9c62717de6790a5811e710a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zgeoff/impz/releases/download/v8.22.0/impz-linux-arm64"
-      sha256 "affb871d695620866cf89cac00335627a5f01a83a075bac0804aae14c723e272"
+      url "https://github.com/zgeoff/impz/releases/download/v8.23.0/impz-linux-arm64"
+      sha256 "1356c21b960d6ce27026afea8bc8dd8a3043c41c736f582d6a2de6140315d2b0"
     end
     on_intel do
-      url "https://github.com/zgeoff/impz/releases/download/v8.22.0/impz-linux-x64"
-      sha256 "c03be04f217b7c59a017911ea8887681b6b9d7fe177436f9ec303c15a79dfdb4"
+      url "https://github.com/zgeoff/impz/releases/download/v8.23.0/impz-linux-x64"
+      sha256 "d8bc4259cc0f3540409949b7190a10109b8d6646be57606cb8b4518269d1b985"
     end
   end
 
