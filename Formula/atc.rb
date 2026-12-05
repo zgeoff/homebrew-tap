@@ -7,22 +7,22 @@ class Atc < Formula
   on_macos do
     on_arm do
       url "https://github.com/zgeoff/atc/releases/download/@zgeoff/atc@9.3.0/atc-darwin-arm64"
-      sha256 "2bea53188c0868ca848e79c59efa5eec4b25cb7ffbdf6dad512dcaf319967062"
+      sha256 "11a208e455b1b43f13f5fd55adad2d49be542d8811596869a1490e4d26c1e7d6"
     end
     on_intel do
       url "https://github.com/zgeoff/atc/releases/download/@zgeoff/atc@9.3.0/atc-darwin-x64"
-      sha256 "76874076175066d19b706149642574cbef78f3302757ddfa8f9efabed062f3d8"
+      sha256 "0490b89292858db4f387bc162679e714bcadb664952f9940938fa9c047f3b754"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/zgeoff/atc/releases/download/@zgeoff/atc@9.3.0/atc-linux-arm64"
-      sha256 "90150780d3fb65556de92ab56642d6c83db0aa596fd84babf7f6a88afad9c5b7"
+      sha256 "b602b300c469daa6fc295e2618eb1d97d8fbf2dd05b484c3c0b29f9f9ffdfe64"
     end
     on_intel do
       url "https://github.com/zgeoff/atc/releases/download/@zgeoff/atc@9.3.0/atc-linux-x64"
-      sha256 "625f5ab5ca72879315a98eafdcba4450a3a4f7f4005d223c7c288585d632c1a5"
+      sha256 "cb19811ec32910ffc185a94eadcf0ce470a9b1677cfa48e4cd6d510a01d2a75d"
     end
   end
 
